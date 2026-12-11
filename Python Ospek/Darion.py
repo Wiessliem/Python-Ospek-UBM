@@ -19,3 +19,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+// [Python for Everybody](https://www.py4e.com/) - Kursus gratis yang sangat baik untuk pemula absolut
